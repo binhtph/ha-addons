@@ -1,4 +1,4 @@
-FROM ghcr.io/binhtph/facedetect:2.0.2
+FROM ghcr.io/binhtph/facedetect:2.0.3
 
 COPY run.sh /run.sh
 RUN chmod +x /run.sh

@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.0.3 - 2026-11-27
+
+- Image `ghcr.io/binhtph/facedetect:2.0.3`, digest `sha256:80cf9dd938622172f6eab1abf828e2f7ace3aaafd2d55ea71131bf145b7ae9d7`
+- Source: binhtph/facedetect@ec929dd
+
 ## 2.0.2 - 2026-11-16
 
 - Image `ghcr.io/binhtph/facedetect:2.0.2`, digest `sha256:4a8bb1c03a5d83773514924b8d448a1f42a39136111f0473143666677fb369d0`
