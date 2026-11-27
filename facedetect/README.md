@@ -42,6 +42,10 @@ Port `8080` vẫn mở để gọi API/giao diện trực tiếp, nhưng **khôn
 3. Trong IRIS: **Cameras → Add camera**, dán link vào **Still image URL**.
 4. Khi có trigger (nút MQTT `Trigger <tên camera>` trong Home Assistant, hoặc gọi `/api/cameras/trigger/<slug>`), IRIS chụp một ảnh và nhận diện.
 
+### Thêm camera của Home Assistant (camera pin, camera cloud)
+
+Ghi `ha://camera.<entity_id>` vào **Still image URL**, ví dụ `ha://camera.b8_02_door_last_photo`. Mỗi lần trigger, IRIS lấy ảnh hiện tại của camera đó qua API Home Assistant (add-on có quyền **Home Assistant API**, không cần token). IRIS không chụp mới: với camera pin, chụp trước rồi mới bấm nút trigger của IRIS.
+
 ### Khuyến nghị quan trọng
 
 - Nên dùng ở khu vực có thêm các lớp an ninh vật lý; không dùng IRIS làm điều kiện duy nhất để mở cửa.
@@ -106,6 +110,10 @@ Port `8080` stays open for direct UI/API access, but it has **no login**. If you
 2. Use its still image link: `http://<go2rtc-host>:1984/api/frame.jpeg?src=<camera_name>`.
 3. In IRIS: **Cameras → Add camera**, paste the link into **Still image URL**.
 4. On a trigger (the MQTT button `Trigger <camera name>` in Home Assistant, or a call to `/api/cameras/trigger/<slug>`), IRIS grabs one image and recognizes it.
+
+### Adding a Home Assistant camera (battery or cloud cameras)
+
+Put `ha://camera.<entity_id>` in **Still image URL**, for example `ha://camera.b8_02_door_last_photo`. On every trigger IRIS fetches that camera's current picture through the Home Assistant API (the add-on has **Home Assistant API** access, no token needed). IRIS does not take a new photo: with a battery camera, capture first, then press the IRIS trigger button.
 
 ### Important recommendations
 
