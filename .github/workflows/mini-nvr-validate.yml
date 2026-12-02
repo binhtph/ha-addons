@@ -1,0 +1,28 @@
+name: Validate Mini NVR catalog entry
+on:
+  pull_request:
+    paths: ['mini-nvr/**', '.github/workflows/mini-nvr-validate.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  catalog:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate manifest and anonymous image index
+        run: |
+          cd mini-nvr
+          python3 <<'PY'
+          import yaml
+          from pathlib import Path
+          c=yaml.safe_load(Path("config.yaml").read_text())
+          assert set(c['arch'])=={'amd64','aarch64'}
+          assert c['ingress'] and not c.get('host_network') and not c.get('docker_api')
+          assert c['image']=='ghcr.io/binhtph/mini-nvr-ha'
+          for f in ['README.md','DOCS.md','CHANGELOG.md','icon.png','logo.png']: assert Path(f).stat().st_size
+          Path('/tmp/nvr-image-ref').write_text(c['image']+':'+c['version'])
+          PY
+          config_dir=$(mktemp -d)
+          docker --config "$config_dir" manifest inspect "$(cat /tmp/nvr-image-ref)" |
+            jq -e '[.manifests[].platform | select(.os=="linux") | .architecture] | sort | unique | . == ["amd64","arm64"]'
