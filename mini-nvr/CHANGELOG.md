@@ -1,3 +1,8 @@
+# 2.9.2.2
+
+- WebRTC tự bật qua Ingress và UDP 8189. App tự dò IPv4 của host qua Supervisor và hỗ trợ tùy chọn `webrtc_hosts` cho LAN/VPN.
+- Smart Audio thử lại khi nguồn RTSP chưa sẵn sàng. AUD hiện ba trạng thái và tooltip hiển thị codec nguồn.
+
 # 2.9.2
 
 - Thêm MQTT Discovery, Smart Live, Camera Wizard, Event Gallery, thông báo và sao lưu video NAS/S3. Quản trị viên bật từng tính năng theo nhu cầu.
