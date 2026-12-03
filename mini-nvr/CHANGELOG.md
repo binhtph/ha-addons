@@ -1,3 +1,8 @@
+# 2.9.1
+
+- Cập nhật image AMD64 và ARM64 cho Mini NVR App.
+- Đã thử cập nhật, Ingress và restore sạch trên HAOS AMD64. Quản lý snapshot mới áp dụng cho bản Standalone.
+
 # 2.9.0
 
 - Mini NVR App dùng image `ghcr.io/binhtph/mini-nvr-ha:2.9.0` cho AMD64 và ARM64. Catalog tiếp tục ở mức `experimental`.
