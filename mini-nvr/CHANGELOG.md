@@ -1,3 +1,8 @@
+# 2.9.2
+
+- Thêm MQTT Discovery, Smart Live, Camera Wizard, Event Gallery, thông báo và sao lưu video NAS/S3. Quản trị viên bật từng tính năng theo nhu cầu.
+- Đã kiểm tra upgrade từ 2.9.1, Ingress, restore lạnh, ghi SD/EVENT HD, gallery, Media chỉ đọc và rollback trên HAOS AMD64. [Biên bản](https://github.com/binhtph/mini-nvr/blob/main/TEST-RESULTS.md)
+
 # 2.9.1
 
 - Cập nhật image AMD64 và ARM64 cho Mini NVR App.
