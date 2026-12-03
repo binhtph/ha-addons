@@ -1,14 +1,18 @@
 # Mini NVR trên Home Assistant
 
-Bản App `2.9.2` dùng `ghcr.io/binhtph/mini-nvr-ha:2.9.2` cho AMD64 và ARM64. OCI index `sha256:06d3c80b4b8fa593279c42631182dca53383ed684ee202098fb34208f53eb6a2` đã được kiểm tra pull ẩn danh trên hai kiến trúc. Catalog ở mức `experimental`. [Hướng dẫn Tiếng Việt](https://github.com/binhtph/mini-nvr/blob/v2.9.2/docs/USER-GUIDE.vi.md) · [English guide](https://github.com/binhtph/mini-nvr/blob/v2.9.2/docs/USER-GUIDE.en.md)
+Bản App `2.9.2.2` dùng `ghcr.io/binhtph/mini-nvr-ha:2.9.2.2` cho AMD64 và ARM64. OCI index `sha256:f61dff71e8a0200246a087e08c0ca6837c200fed48d44a481c332e73ce9e6ba2` đã được kiểm tra pull ẩn danh trên hai kiến trúc. Catalog ở mức `experimental`. [Hướng dẫn Tiếng Việt](https://github.com/binhtph/mini-nvr/blob/v2.9.2.2/docs/USER-GUIDE.vi.md) · [English guide](https://github.com/binhtph/mini-nvr/blob/v2.9.2.2/docs/USER-GUIDE.en.md)
 
 ## Cài và mở bản ghi đầu tiên
 
-1. Trong **Settings → Apps → App Store → Repositories**, thêm repository `https://github.com/binhtph/ha-addons`. Làm mới App Store, chọn **Mini NVR** và xác nhận phiên bản `2.9.2` khi cài.
+1. Trong **Settings → Apps → App Store → Repositories**, thêm repository `https://github.com/binhtph/ha-addons`. Làm mới App Store, chọn **Mini NVR** và xác nhận phiên bản `2.9.2.2` khi cài.
 2. Trong **Configuration**, đặt `admin_password` dài 10–256 ký tự. Chọn `quota_gib` theo dung lượng trống và `timezone` theo tên IANA. Giữ `direct_web: false` nếu dùng Ingress.
 3. Bấm **Start**, bật **Show in sidebar** nếu muốn rồi chọn **Open Web UI**. Dùng **Admin Login** trong Mini NVR để thêm một camera với luồng SD và HD. Kiểm tra **Live View** và **Storage** trước khi bật **SD** hoặc **SD + Event HD**. Chờ đoạn ghi hoàn tất rồi chọn camera, thời điểm và luồng trong **Playback**.
 
 Nếu cần truy cập trực tiếp qua LAN hoặc VPN tin cậy, đặt `direct_web`, `viewer_password` và ánh xạ cổng 8088 ở phần **Network**. Dùng tài khoản `viewer` cho Basic Auth. Quản lý mật khẩu và RTSP có xác thực trong giao diện riêng.
+
+## WebRTC qua LAN và VPN
+
+WebRTC tự bật. Giữ cổng UDP 8189 trong mục **Network**. App lấy địa chỉ IPv4 của máy Home Assistant từ Supervisor và dùng **Auto** khi trình duyệt chưa lưu giao thức. Nếu IP VPN không xuất hiện, điền `webrtc_hosts` bằng các IPv4 có thể truy cập, phân cách bằng dấu phẩy, rồi khởi động lại App. Ingress chuyển WHEP qua HTTP và trình duyệt nhận media trực tiếp qua UDP. **Auto** sẽ chuyển sang HLS nếu đường UDP không kết nối. [Hướng dẫn WebRTC](https://github.com/binhtph/mini-nvr/blob/v2.9.2.2/docs/SMART-LIVE.md)
 
 ## Sao lưu, cập nhật và rollback
 
@@ -17,4 +21,4 @@ Nếu cần truy cập trực tiếp qua LAN hoặc VPN tin cậy, đặt `direc
 - Sau cập nhật, kiểm tra phiên bản, Ingress, Storage Guard, trạng thái REC SD, Event Provider và Playback. Để rollback, restore backup tạo trước cập nhật trong **Settings → System → Backups** với image cũ còn khả dụng.
 - Khi chuyển sang VM sạch, restore riêng App trước. Kiểm tra camera và bản ghi mới, sau đó gắn lại kho video để xem clip cũ. [Sao lưu của Home Assistant](https://www.home-assistant.io/common-tasks/general/#backups)
 
-Cài và Ingress với đúng digest đã PASS trên VM HAOS 18.4 AMD64. Build và pull ARM64 đã kiểm tra qua CI. Nghiệm thu Supervisor trên HAOS ARM64 ghi **NOT RUN**. [Biên bản nghiệm thu](https://github.com/binhtph/mini-nvr/blob/main/TEST-RESULTS.md) · [Phát hành Mini NVR v2.9.2](https://github.com/binhtph/mini-nvr/releases/tag/v2.9.2)
+Nghiệm thu trên hai VM HAOS 18.4 AMD64 đã PASS cập nhật, WebRTC và HLS fallback qua Ingress, restore lạnh đúng digest, ghi SD/EVENT HD và rollback. [CI nghiệm thu](https://github.com/binhtph/mini-nvr/actions/runs/47115668830) Build và pull ARM64 đã kiểm tra qua CI. Nghiệm thu Supervisor trên HAOS ARM64 ghi **NOT RUN**. [Biên bản nghiệm thu](https://github.com/binhtph/mini-nvr/blob/main/TEST-RESULTS.md) · [Phát hành Mini NVR v2.9.2.2](https://github.com/binhtph/mini-nvr/releases/tag/v2.9.2.2)
