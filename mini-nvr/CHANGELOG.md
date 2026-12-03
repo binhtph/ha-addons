@@ -1,3 +1,9 @@
+# 2.9.0
+
+- Mini NVR App dùng image `ghcr.io/binhtph/mini-nvr-ha:2.9.0` cho AMD64 và ARM64. Catalog tiếp tục ở mức `experimental`.
+- HAOS AMD64 đã qua cài, Ingress, nâng cấp, rollback, backup riêng App và restore sạch. Sau restore, REC SD và clip EVENT HD tổng hợp đều phát được. Diagnostics 1.2 báo lỗi khi kho ghi chỉ đọc. [Kết quả kiểm thử](https://github.com/binhtph/mini-nvr/blob/main/TEST-RESULTS.md)
+- Có hướng dẫn cài, mở bản ghi đầu tiên, sao lưu và rollback cho người dùng mới. [Tiếng Việt](https://github.com/binhtph/mini-nvr/blob/v2.9.0/docs/USER-GUIDE.vi.md) · [English](https://github.com/binhtph/mini-nvr/blob/v2.9.0/docs/USER-GUIDE.en.md)
+
 # 2.9.0-beta.3
 
 - Thêm bản App thử nghiệm dùng image GHCR cho AMD64 và ARM64. Web UI có nút VI / EN và giữ ngôn ngữ qua reload.
