@@ -19,6 +19,7 @@ jobs:
           c=yaml.safe_load(Path("config.yaml").read_text())
           assert set(c['arch'])=={'amd64','aarch64'}
           assert c['ingress'] and not c.get('host_network') and not c.get('docker_api')
+          assert c.get("panel_admin") is False, "Mini NVR App sidebar must remain available to regular HA users"
           assert c['image']=='ghcr.io/binhtph/mini-nvr-ha'
           for f in ['README.md','DOCS.md','CHANGELOG.md','icon.png','logo.png']: assert Path(f).stat().st_size
           changelog = Path('CHANGELOG.md').read_text(encoding='utf-8').splitlines()
