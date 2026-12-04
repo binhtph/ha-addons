@@ -1,3 +1,13 @@
+# 2.9.4
+
+- Trong **Cấu hình → Home Assistant MQTT Discovery**, dùng cổng 1883 với **Dùng TLS** tắt, hoặc cổng 8883 với **Dùng TLS** bật, tùy listener của broker. Cổng tùy chỉnh vẫn dùng được. Cấu hình đã lưu tiếp tục dùng TLS và xác minh chứng chỉ.
+- Khi đổi listener đang dùng, tắt Discovery và đợi trạng thái `disabled` trước khi đổi. [Hướng dẫn MQTT](https://github.com/binhtph/mini-nvr/blob/v2.9.4/docs/INTEGRATIONS.md) · [Bản phát hành](https://github.com/binhtph/mini-nvr/releases/tag/v2.9.4)
+
+# 2.9.3
+
+- App hỗ trợ ổ Media riêng. Đặt `recording_storage: camera` để ghi vào `/media/camera/mini-nvr`. Để trống tùy chọn để tiếp tục dùng kho hiện có. Storage Guard chặn ghi và xóa khi mất mount hoặc ổ chỉ đọc.
+- Quản trị viên HA có thể bật **Show in sidebar** để người dùng thường xem live và phát lại qua Ingress. Các tác vụ quản trị vẫn yêu cầu đăng nhập Mini NVR Admin. [Hướng dẫn Home Assistant](https://github.com/binhtph/mini-nvr/blob/v2.9.3/docs/HOME-ASSISTANT.md) · [Bản phát hành](https://github.com/binhtph/mini-nvr/releases/tag/v2.9.3)
+
 # 2.9.2.2
 
 - WebRTC tự bật qua Ingress và UDP 8189. App tự dò IPv4 của host qua Supervisor và hỗ trợ tùy chọn `webrtc_hosts` cho LAN/VPN.
