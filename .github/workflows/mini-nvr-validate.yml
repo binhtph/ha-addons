@@ -21,6 +21,10 @@ jobs:
           assert c['ingress'] and not c.get('host_network') and not c.get('docker_api')
           assert c['image']=='ghcr.io/binhtph/mini-nvr-ha'
           for f in ['README.md','DOCS.md','CHANGELOG.md','icon.png','logo.png']: assert Path(f).stat().st_size
+          changelog = Path('CHANGELOG.md').read_text(encoding='utf-8').splitlines()
+          latest = next((line[2:].strip() for line in changelog if line.startswith('# ')), '')
+          if latest != c['version']:
+              raise SystemExit(f"CHANGELOG.md must start with version {c['version']}; found {latest or '(missing)'}")
           Path('/tmp/nvr-image-ref').write_text(c['image']+':'+c['version'])
           PY
           config_dir=$(mktemp -d)
