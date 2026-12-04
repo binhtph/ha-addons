@@ -1,3 +1,8 @@
+# 2.9.5
+
+- MQTT Discovery gom entity của hệ thống và các camera vào cùng device Mini NVR. Installation ID, `unique_id` và topic MQTT được giữ nguyên.
+- Giữ Discovery bật khi nâng cấp. Rà automation và template chỉ tham chiếu device camera cũ, rồi chọn device Mini NVR hoặc entity tương ứng. [Hướng dẫn nâng cấp MQTT](https://github.com/binhtph/mini-nvr/blob/v2.9.5/docs/INTEGRATIONS.md#nâng-cấp-lên-v295--upgrade-to-v295) · [Changelog đầy đủ](https://github.com/binhtph/mini-nvr/blob/v2.9.5/CHANGELOG.md)
+
 # 2.9.4
 
 - Trong **Cấu hình → Home Assistant MQTT Discovery**, dùng cổng 1883 với **Dùng TLS** tắt, hoặc cổng 8883 với **Dùng TLS** bật, tùy listener của broker. Cổng tùy chỉnh vẫn dùng được. Cấu hình đã lưu tiếp tục dùng TLS và xác minh chứng chỉ.
