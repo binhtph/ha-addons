@@ -1,3 +1,9 @@
+# 2.9.6
+
+- Live ưu tiên video trên điện thoại. Playback đặt camera và ngày cạnh player. Sáu nhóm cấu hình giữ bản nháp khi chuyển nhóm.
+- MQTT Discovery đọc lại broker, username, TLS và trạng thái có mật khẩu sau khi tải lại hoặc restart. NAS và S3 có form riêng. Notification Center nằm ở Nâng cao.
+- Supervisor trên HAOS AMD64 đã xác minh restore sang VM sạch, ghi SD và phát clip EVENT HD mới, rollback về v2.9.5. [Biên bản](https://github.com/binhtph/mini-nvr/releases/download/v2.9.6/ACCEPTANCE-v2.9.6.md) · [Hướng dẫn](https://github.com/binhtph/mini-nvr/blob/v2.9.6/docs/FEATURES.vi.md)
+
 # 2.9.5
 
 - MQTT Discovery gom entity của hệ thống và các camera vào cùng device Mini NVR. Installation ID, `unique_id` và topic MQTT được giữ nguyên.
