@@ -1,3 +1,8 @@
+# 2.9.7
+
+- Live có lại tiêu đề và nút điều khiển gọn hơn. Enter xác nhận form Admin. Nút Smart Audio đổi sang xanh khi AAC relay chạy.
+- Home Assistant App có thể kiểm tra và đóng tác vụ bảo trì chưa xác định, rồi khởi động MediaMTX đã dừng nếu kho ghi an toàn. Đã thử nâng cấp, restore VM sạch và rollback về v2.9.6 trên HAOS AMD64. [Biên bản nghiệm thu](https://github.com/binhtph/mini-nvr/releases/download/v2.9.7/ACCEPTANCE-v2.9.7.md) · [Changelog đầy đủ](https://github.com/binhtph/mini-nvr/blob/v2.9.7/CHANGELOG.md)
+
 # 2.9.6
 
 - Live ưu tiên video trên điện thoại. Playback đặt camera và ngày cạnh player. Sáu nhóm cấu hình giữ bản nháp khi chuyển nhóm.
