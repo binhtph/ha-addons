@@ -1,3 +1,8 @@
+# 2.9.8
+
+- Cập nhật image Mini NVR App AMD64 và ARM64. Đã kiểm tra nâng cấp từ 2.9.7, Ingress, backup/restore sạch và rollback qua Supervisor trên HAOS AMD64. [Biên bản nghiệm thu](https://github.com/binhtph/mini-nvr/releases/download/v2.9.8/ACCEPTANCE-v2.9.8.md)
+- Bản phát hành dùng chung có bản vá dò LAN ONVIF và tự cài Paho sau xác nhận FRESH cho Standalone. [Changelog đầy đủ](https://github.com/binhtph/mini-nvr/blob/v2.9.8/CHANGELOG.md)
+
 # 2.9.7
 
 - Live có lại tiêu đề và nút điều khiển gọn hơn. Enter xác nhận form Admin. Nút Smart Audio đổi sang xanh khi AAC relay chạy.
