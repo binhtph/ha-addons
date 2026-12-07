@@ -1,3 +1,9 @@
+# 2.9.9
+
+- Sao lưu nhiều đích NAS, SMB 3, S3-compatible và Google Drive. Phát lại bản sao đã xác minh bằng MP4 Range. Đích bắt buộc giữ clip cục bộ đến khi các bản sao cần thiết đã được xác minh.
+- Google Drive nhập OAuth JSON, tái sử dụng thư mục đã liên kết và xếp clip mới vào thư mục theo luồng. Giao diện có một nút bật/tạm dừng sao lưu và lịch sử theo tên đích. [Hướng dẫn VI](https://github.com/binhtph/mini-nvr/blob/v2.9.9/docs/ARCHIVE-STORAGE.vi.md) · [English](https://github.com/binhtph/mini-nvr/blob/v2.9.9/docs/ARCHIVE-STORAGE.en.md)
+- Image AMD64 và ARM64 pull công khai. HAOS AMD64 đã kiểm nghiệm nâng từ 2.9.8, Ingress, backup chỉ App, restore lạnh, REC SD, EVENT HD và rollback. [Biên bản](https://github.com/binhtph/mini-nvr/releases/download/v2.9.9/ACCEPTANCE-v2.9.9.md) · [Changelog](https://github.com/binhtph/mini-nvr/blob/v2.9.9/CHANGELOG.md)
+
 # 2.9.8
 
 - Cập nhật image Mini NVR App AMD64 và ARM64. Đã kiểm tra nâng cấp từ 2.9.7, Ingress, backup/restore sạch và rollback qua Supervisor trên HAOS AMD64. [Biên bản nghiệm thu](https://github.com/binhtph/mini-nvr/releases/download/v2.9.8/ACCEPTANCE-v2.9.8.md)
