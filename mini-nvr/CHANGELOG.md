@@ -1,3 +1,9 @@
+# 2.9.10.1
+
+- Thêm **Giữ kết nối luồng HD** cho từng camera dùng **SD + Event HD**. Khi bật, HD vẫn kết nối sau POST, recorder HD dừng và SD tiếp tục ghi. Mặc định tắt vì giữ HD kết nối sẽ dùng thêm băng thông cả khi không có người xem.
+- [Hướng dẫn Tiếng Việt](https://github.com/binhtph/mini-nvr/blob/v2.9.10.1/docs/USER-GUIDE.vi.md) · [English guide](https://github.com/binhtph/mini-nvr/blob/v2.9.10.1/docs/USER-GUIDE.en.md)
+- HAOS AMD64 đã kiểm tra Ingress, nâng cấp, restore sạch và rollback qua Supervisor. [Biên bản](https://github.com/binhtph/mini-nvr/releases/download/v2.9.10.1/ACCEPTANCE-v2.9.10.1.md)
+
 # 2.9.10
 
 - Google Drive qua HA Ingress dùng callback cùng nguồn. Có nút tải tệp callback và hướng dẫn ngay trong mục Google Drive.
