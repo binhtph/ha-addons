@@ -1,3 +1,9 @@
+# 2.9.10
+
+- Google Drive qua HA Ingress dùng callback cùng nguồn. Có nút tải tệp callback và hướng dẫn ngay trong mục Google Drive.
+- Giao diện đích sao lưu và nút hiện/ẩn mật khẩu Admin đồng bộ với Standalone và Docker Compose. Gói cấu hình mã hóa chuyển MQTT và đích sao lưu sang host khác. Mật khẩu Admin và Viewer theo host đích.
+- HAOS AMD64 đạt Ingress, tải tệp callback, nâng cấp, backup riêng App, restore sạch, REC SD/EVENT HD và rollback. [Biên bản](https://github.com/binhtph/mini-nvr/releases/download/v2.9.10/ACCEPTANCE-v2.9.10.md)
+
 # 2.9.9
 
 - Sao lưu nhiều đích NAS, SMB 3, S3-compatible và Google Drive. Phát lại bản sao đã xác minh bằng MP4 Range. Đích bắt buộc giữ clip cục bộ đến khi các bản sao cần thiết đã được xác minh.
