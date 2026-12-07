@@ -1,12 +1,12 @@
 # Mini NVR trên Home Assistant
 
-Bản App `2.9.8` dùng `ghcr.io/binhtph/mini-nvr-ha:2.9.8` cho AMD64 và ARM64. OCI index `sha256:83dedf2b6911a31967a14c6dea1de7750d230359841edcfcd9563c27aed34dad` đã được kiểm tra pull ẩn danh trên hai kiến trúc. Catalog ở mức `experimental`. [Hướng dẫn Tiếng Việt](https://github.com/binhtph/mini-nvr/blob/v2.9.8/docs/USER-GUIDE.vi.md) · [English guide](https://github.com/binhtph/mini-nvr/blob/v2.9.8/docs/USER-GUIDE.en.md)
+Bản App `2.9.9` dùng `ghcr.io/binhtph/mini-nvr-ha:2.9.9` cho AMD64 và ARM64. OCI index `sha256:f47a6dfa8e7aa301c61aa3f64ebbaf8d369ae159388ecc00b7217787e07ac365` đã được kiểm tra pull ẩn danh trên hai kiến trúc. Catalog ở mức `experimental`. [Hướng dẫn Tiếng Việt](https://github.com/binhtph/mini-nvr/blob/v2.9.9/docs/USER-GUIDE.vi.md) · [English guide](https://github.com/binhtph/mini-nvr/blob/v2.9.9/docs/USER-GUIDE.en.md)
 
-[Hướng dẫn theo tính năng](https://github.com/binhtph/mini-nvr/blob/v2.9.8/docs/FEATURES.vi.md) · [Feature guide](https://github.com/binhtph/mini-nvr/blob/v2.9.8/docs/FEATURES.en.md)
+[Hướng dẫn theo tính năng](https://github.com/binhtph/mini-nvr/blob/v2.9.9/docs/FEATURES.vi.md) · [Feature guide](https://github.com/binhtph/mini-nvr/blob/v2.9.9/docs/FEATURES.en.md)
 
 ## Cài và mở bản ghi đầu tiên
 
-1. Trong **Settings → Apps → App Store → Repositories**, thêm repository `https://github.com/binhtph/ha-addons`. Làm mới App Store, chọn **Mini NVR** và xác nhận phiên bản `2.9.8` khi cài.
+1. Trong **Settings → Apps → App Store → Repositories**, thêm repository `https://github.com/binhtph/ha-addons`. Làm mới App Store, chọn **Mini NVR** và xác nhận phiên bản `2.9.9` khi cài.
 2. Trong **Configuration**, đặt `admin_password` dài 10–256 ký tự. Chọn `quota_gib` theo dung lượng trống và `timezone` theo tên IANA. Giữ `direct_web: false` nếu dùng Ingress.
 3. Bấm **Start**, bật **Show in sidebar** nếu muốn rồi chọn **Open Web UI**. Dùng **Admin Login** trong Mini NVR để thêm một camera với luồng SD và HD. Kiểm tra **Live View** và **Storage** trước khi bật **SD** hoặc **SD + Event HD**. Chờ đoạn ghi hoàn tất rồi chọn camera, thời điểm và luồng trong **Playback**.
 
@@ -19,13 +19,13 @@ Nếu cần truy cập trực tiếp qua LAN hoặc VPN tin cậy, đặt `direc
 - Người dùng HA thường có thể xem live và phát lại. Thay đổi cấu hình, chế độ ghi hoặc xóa clip yêu cầu đăng nhập **Mini NVR Admin**.
 - Trên Home Assistant 2026.11 trở lên, thêm **Local disk storage** với loại **Media** và tên `camera` trong **Settings → System → Storage**. Trong **Configuration** của App, đặt `recording_storage: camera`, lưu rồi khởi động lại. Clip mới nằm dưới `/media/camera/mini-nvr`.
 - Để trống `recording_storage` để tiếp tục dùng kho cũ. Clip ở lại kho ban đầu khi chuyển ổ. Nếu mất mount hoặc mount chỉ đọc, Storage Guard chặn ghi và xóa. Gắn lại Media, khởi động lại App rồi kiểm tra Diagnostics và Playback.
-- Trong **Cấu hình → Tích hợp HA → Home Assistant MQTT Discovery**, tắt **Dùng TLS** cho broker MQTT thường trên cổng `1883`, hoặc bật cho listener TLS, thường cổng `8883`. Nhập cổng thực tế nếu broker dùng cổng riêng. Cấu hình cũ tiếp tục dùng TLS và xác minh chứng chỉ. Khi lưu, để trống mật khẩu để giữ secret cũ hoặc chọn xóa để gỡ. Tắt Discovery và đợi **Đã tắt** trước khi đổi listener. [Chi tiết MQTT](https://github.com/binhtph/mini-nvr/blob/v2.9.8/docs/INTEGRATIONS.md) · [Hướng dẫn ổ Media](https://github.com/binhtph/mini-nvr/blob/v2.9.8/docs/HOME-ASSISTANT.md)
+- Trong **Cấu hình → Tích hợp HA → Home Assistant MQTT Discovery**, tắt **Dùng TLS** cho broker MQTT thường trên cổng `1883`, hoặc bật cho listener TLS, thường cổng `8883`. Nhập cổng thực tế nếu broker dùng cổng riêng. Cấu hình cũ tiếp tục dùng TLS và xác minh chứng chỉ. Khi lưu, để trống mật khẩu để giữ secret cũ hoặc chọn xóa để gỡ. Tắt Discovery và đợi **Đã tắt** trước khi đổi listener. [Chi tiết MQTT](https://github.com/binhtph/mini-nvr/blob/v2.9.9/docs/INTEGRATIONS.md) · [Hướng dẫn ổ Media](https://github.com/binhtph/mini-nvr/blob/v2.9.9/docs/HOME-ASSISTANT.md)
 
-MQTT Discovery đưa các entity hệ thống và camera vào cùng device Mini NVR. Nếu đã dùng MQTT ở bản 2.9.4, hãy giữ Discovery bật khi cập nhật. Kiểm tra automation và dashboard chỉ tham chiếu device camera cũ, rồi chọn lại device Mini NVR hoặc entity tương ứng. [Hướng dẫn nâng cấp MQTT](https://github.com/binhtph/mini-nvr/blob/v2.9.8/docs/INTEGRATIONS.md#nâng-cấp-lên-v295--upgrade-to-v295)
+MQTT Discovery đưa các entity hệ thống và camera vào cùng device Mini NVR. Nếu đã dùng MQTT ở bản 2.9.4, hãy giữ Discovery bật khi cập nhật. Kiểm tra automation và dashboard chỉ tham chiếu device camera cũ, rồi chọn lại device Mini NVR hoặc entity tương ứng. [Hướng dẫn nâng cấp MQTT](https://github.com/binhtph/mini-nvr/blob/v2.9.9/docs/INTEGRATIONS.md#nâng-cấp-lên-v295--upgrade-to-v295)
 
 ## WebRTC qua LAN và VPN
 
-WebRTC tự bật. Giữ cổng UDP 8189 trong mục **Network**. App lấy địa chỉ IPv4 của máy Home Assistant từ Supervisor và dùng **Auto** khi trình duyệt chưa lưu giao thức. Nếu IP VPN không xuất hiện, điền `webrtc_hosts` bằng các IPv4 có thể truy cập, phân cách bằng dấu phẩy, rồi khởi động lại App. Ingress chuyển WHEP qua HTTP và trình duyệt nhận media trực tiếp qua UDP. **Auto** sẽ chuyển sang HLS nếu đường UDP không kết nối. [Hướng dẫn WebRTC](https://github.com/binhtph/mini-nvr/blob/v2.9.8/docs/SMART-LIVE.md)
+WebRTC tự bật. Giữ cổng UDP 8189 trong mục **Network**. App lấy địa chỉ IPv4 của máy Home Assistant từ Supervisor và dùng **Auto** khi trình duyệt chưa lưu giao thức. Nếu IP VPN không xuất hiện, điền `webrtc_hosts` bằng các IPv4 có thể truy cập, phân cách bằng dấu phẩy, rồi khởi động lại App. Ingress chuyển WHEP qua HTTP và trình duyệt nhận media trực tiếp qua UDP. **Auto** sẽ chuyển sang HLS nếu đường UDP không kết nối. [Hướng dẫn WebRTC](https://github.com/binhtph/mini-nvr/blob/v2.9.9/docs/SMART-LIVE.md)
 
 ## Sao lưu, cập nhật và rollback
 
@@ -34,8 +34,8 @@ WebRTC tự bật. Giữ cổng UDP 8189 trong mục **Network**. App lấy đ�
 - Sau cập nhật, kiểm tra phiên bản, Ingress, Storage Guard, trạng thái REC SD, Event Provider và Playback. Để rollback, restore backup tạo trước cập nhật trong **Settings → System → Backups** với image cũ còn khả dụng.
 - Khi chuyển sang VM sạch, restore riêng App trước. Kiểm tra camera và bản ghi mới, sau đó gắn lại kho video để xem clip cũ. [Sao lưu của Home Assistant](https://www.home-assistant.io/common-tasks/general/#backups)
 
-Nghiệm thu HAOS AMD64 đã PASS nâng cấp từ 2.9.7, Ingress, backup chỉ App, restore sạch đúng digest, REC SD/EVENT HD và rollback. Build và pull ARM64 đã kiểm tra qua CI. Nghiệm thu Supervisor trên HAOS ARM64 ghi **NOT RUN**. [CI nghiệm thu](https://github.com/binhtph/mini-nvr/actions/runs/47505893195/job/145635357121) · [Biên bản nghiệm thu](https://github.com/binhtph/mini-nvr/releases/download/v2.9.8/ACCEPTANCE-v2.9.8.md) · [Phát hành Mini NVR v2.9.8](https://github.com/binhtph/mini-nvr/releases/tag/v2.9.8)
+Nghiệm thu HAOS AMD64 đã PASS nâng cấp từ 2.9.8, Ingress, backup chỉ App, restore sạch đúng digest, REC SD/EVENT HD và rollback. Build và pull ARM64 đã kiểm tra qua CI. Nghiệm thu Supervisor trên HAOS ARM64 ghi **NOT RUN**. [CI nghiệm thu](https://github.com/binhtph/mini-nvr/actions/runs/47789237405/job/146539005014) · [Biên bản nghiệm thu](https://github.com/binhtph/mini-nvr/releases/download/v2.9.9/ACCEPTANCE-v2.9.9.md) · [Phát hành Mini NVR v2.9.9](https://github.com/binhtph/mini-nvr/releases/tag/v2.9.9)
 
 ## MediaMTX và trạng thái bảo trì
 
-Trong **Hệ thống → Tổng quan**, Admin dùng **Kiểm tra để mở khóa** khi tác vụ trước còn Chưa xác định. Sau khi App xác minh trạng thái và Storage Guard, chờ hết thời gian chờ rồi chọn **Restart MediaMTX** nếu cần khởi động dịch vụ. Xem **Hệ thống → Logs → Service restart**. [Hướng dẫn VI/EN](https://github.com/binhtph/mini-nvr/blob/v2.9.8/docs/HOME-ASSISTANT.md#kiểm-tra-tác-vụ-restart--restart-maintenance)
+Trong **Hệ thống → Tổng quan**, Admin dùng **Kiểm tra để mở khóa** khi tác vụ trước còn Chưa xác định. Sau khi App xác minh trạng thái và Storage Guard, chờ hết thời gian chờ rồi chọn **Restart MediaMTX** nếu cần khởi động dịch vụ. Xem **Hệ thống → Logs → Service restart**. [Hướng dẫn VI/EN](https://github.com/binhtph/mini-nvr/blob/v2.9.9/docs/HOME-ASSISTANT.md#kiểm-tra-tác-vụ-restart--restart-maintenance)
