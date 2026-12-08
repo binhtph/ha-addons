@@ -1,3 +1,7 @@
+# 2.9.11
+- Lịch sử sao lưu hiển thị tên clip, tiến độ và SHA-256 sau xác minh.
+- Bản phát hành: https://github.com/binhtph/mini-nvr/releases/tag/v2.9.11
+
 # 2.9.10.2
 
 - Hướng dẫn chọn URI chuyển hướng Google Drive khi truy cập qua IP hoặc tên máy LAN. Nhập JSON để chọn URI đã đăng ký. Với HTTPS Ingress, App tiếp tục gợi ý callback `/local/mini-nvr-drive-oauth.html`.
