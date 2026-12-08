@@ -1,3 +1,11 @@
+# 2.9.12
+
+- Tự phát hiện bản phát hành ổn định mới trên GitHub (kèm trạng thái catalog HAOS), không tự cài hoặc restart.
+- Google Drive giữ tên file clip gốc theo camNN/YYYY/MM/DD/<tên-file-local>, giữ nguyên clip cũ và dọn an toàn thư mục rỗng từ lá lên cha khi bật tự dọn bản sao.
+- Sửa lỗi 504 / OperationalError của lịch sử tác vụ (SQLite WAL, chỉ mục, giao dịch ngắn, phân trang, tách rõ mã lỗi và chống gọi trùng ở UI).
+- Ngăn đưa job của đích đã gỡ về hàng đợi và thêm thao tác Admin **Dọn tác vụ mất đích** (xem trước → xác nhận).
+- HAOS AMD64 đã qua nâng cấp từ 2.9.11, Ingress, backup riêng App, restore sạch và rollback qua Supervisor. Bản phát hành: https://github.com/binhtph/mini-nvr/releases/tag/v2.9.12
+
 # 2.9.11
 - Lịch sử sao lưu hiển thị tên clip, tiến độ và SHA-256 sau xác minh.
 - Bản phát hành: https://github.com/binhtph/mini-nvr/releases/tag/v2.9.11
