@@ -11,6 +11,7 @@
 - [Tork](tork/) — Torznab indexer with Web TUI for Radarr/Sonarr.
 - [YouTube Music Lite](youtube_cast_addon/) — Addon phát nhạc YouTube dành cho Home Assistant.
 - [IRIS Face Recognition](facedetect/) — Nhận diện khuôn mặt local bằng InsightFace (image `ghcr.io/binhtph/facedetect`).
+- [Mini NVR](mini-nvr/) — Lưu trữ camera thông qua RSTP (image `ghcr.io/binhtph/mini-nvr-ha`).
 
 
 ## Updating
