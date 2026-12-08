@@ -1,3 +1,9 @@
+# 2.9.10.2
+
+- Hướng dẫn chọn URI chuyển hướng Google Drive khi truy cập qua IP hoặc tên máy LAN. Nhập JSON để chọn URI đã đăng ký. Với HTTPS Ingress, App tiếp tục gợi ý callback `/local/mini-nvr-drive-oauth.html`.
+- [Hướng dẫn Google Drive tiếng Việt](https://github.com/binhtph/mini-nvr/blob/v2.9.10.2/docs/ARCHIVE-STORAGE.vi.md) · [English guide](https://github.com/binhtph/mini-nvr/blob/v2.9.10.2/docs/ARCHIVE-STORAGE.en.md)
+- HAOS AMD64 đã kiểm tra Ingress, nâng cấp, restore sạch và rollback qua Supervisor. [Biên bản](https://github.com/binhtph/mini-nvr/releases/download/v2.9.10.2/ACCEPTANCE-v2.9.10.2.md)
+
 # 2.9.10.1
 
 - Thêm **Giữ kết nối luồng HD** cho từng camera dùng **SD + Event HD**. Khi bật, HD vẫn kết nối sau POST, recorder HD dừng và SD tiếp tục ghi. Mặc định tắt vì giữ HD kết nối sẽ dùng thêm băng thông cả khi không có người xem.
