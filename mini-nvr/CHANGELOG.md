@@ -1,3 +1,8 @@
+# 3.0.1
+
+- Hợp nhất Web UI theo đúng bố cục **6 màn hình · sub-tab gạch chân** của bản demo Soft Flat mà vẫn giữ nguyên **100% tính năng** (**GIÁM SÁT:** Live View, Xem lại; **QUẢN LÝ:** Camera & Ghi hình, Lưu trữ & Sao lưu, Tích hợp, Hệ thống).
+- Chuyển card/bảng sang mặt phẳng Soft Flat không viền, gom **TÀI NGUYÊN / RESOURCES** vào chân sidebar desktop và dùng **thanh 6 tab cố định dưới đáy** trên điện thoại.
+- HAOS AMD64 đã qua nâng cấp từ 3.0.0, Ingress, backup riêng App, restore sạch và rollback qua Supervisor. Bản phát hành: https://github.com/binhtph/mini-nvr/releases/tag/v3.0.1
 # 3.0.0
 
 - Thiết kế lại toàn bộ Web UI theo phong cách **Soft Flat** (bề mặt phẳng gọn, bo góc nhẹ, không đổ bóng/gradient nặng), chia sidebar thành **GIÁM SÁT / MONITORING** và **QUẢN LÝ / MANAGEMENT**, giữ nguyên 100% tính năng, 6 tab và 6 nhóm cấu hình.
