@@ -1,3 +1,8 @@
+# 3.0.0
+
+- Thiết kế lại toàn bộ Web UI theo phong cách **Soft Flat** (bề mặt phẳng gọn, bo góc nhẹ, không đổ bóng/gradient nặng), chia sidebar thành **GIÁM SÁT / MONITORING** và **QUẢN LÝ / MANAGEMENT**, giữ nguyên 100% tính năng, 6 tab và 6 nhóm cấu hình.
+- Bổ sung bộ chọn **3 màu nhấn** (**Đơn sắc / Xanh / Hổ phách**) cùng chế độ **Sáng / Tối / Hệ thống**, bảng **TÀI NGUYÊN / RESOURCES** Xanh/Vàng/Đỏ theo ngưỡng và phản hồi nhấn nút trực quan.
+- HAOS AMD64 đã qua nâng cấp từ 2.9.12, Ingress, backup riêng App, restore sạch và rollback qua Supervisor. Bản phát hành: https://github.com/binhtph/mini-nvr/releases/tag/v3.0.0
 # 2.9.12
 
 - Tự phát hiện bản phát hành ổn định mới trên GitHub (kèm trạng thái catalog HAOS), không tự cài hoặc restart.
