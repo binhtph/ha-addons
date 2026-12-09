@@ -1,3 +1,9 @@
+# 3.0.2
+
+- Hoàn thiện giao diện **Soft Flat khớp 100% bản demo**: gộp nút SD/HD trên Live thành 1 nút nhấn, nút dừng kiêm kết nối lại toàn bộ camera trên view, bỏ chữ thừa dưới footer; gộp thẳng lịch bản ghi vào 1 ô chọn ngày ở Xem lại; bảng Camera thêm cột Chi tiết và menu 3 chấm (`⋯`) có mục Xem log; Chuông thông báo cạnh icon Admin; đồng hồ nhỏ & nút báo bản mới mở GitHub Release ở đáy sidebar.
+- Lưu trữ & Sao lưu hiển thị `x / y GiB · ước tính z ngày`, 5 ô thống kê trong Ổ ghi, thanh tiến trình upload trực tiếp trên từng đích sao lưu, nút gạt `Log` lọc lịch sử theo từng đích, đưa `+ Thêm đích sao lưu` lên cùng dòng tiêu đề, và tắt đích sao lưu (`archive-disable`) sẽ buộc dừng + xóa sạch tiến trình & log liên quan; bỏ thẻ Dung lượng kho sao lưu trùng lặp trong Hệ thống; Cài đặt chung tự động lưu Tỷ lệ khung hình & Mặc định Live và gộp nút Nhập backup.
+- HAOS AMD64 đã qua nâng cấp từ 3.0.1, Ingress, backup riêng App, restore sạch và rollback qua Supervisor (`verify-staged-app / supervisor` PASS). Bản phát hành: https://github.com/binhtph/mini-nvr/releases/tag/v3.0.2
+
 # 3.0.1
 
 - Hợp nhất Web UI theo đúng bố cục **6 màn hình · sub-tab gạch chân** của bản demo Soft Flat mà vẫn giữ nguyên **100% tính năng** (**GIÁM SÁT:** Live View, Xem lại; **QUẢN LÝ:** Camera & Ghi hình, Lưu trữ & Sao lưu, Tích hợp, Hệ thống).
