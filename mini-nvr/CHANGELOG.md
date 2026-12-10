@@ -1,3 +1,10 @@
+# 3.0.5.2
+
+- **Nguồn sự kiện:** chọn và kiểm tra nguồn ngay trên thanh điều khiển.
+- **Sao lưu:** thêm nút **Hủy** cho đích mới và đổi nút tải lại lịch sử tác vụ thành **Làm mới**.
+- **Ổ ghi:** bỏ dòng đường dẫn và trạng thái quota. Cảnh báo Storage Guard vẫn hiện khi kho ghi có lỗi.
+- HAOS AMD64 đã kiểm tra nâng cấp từ v3.0.5.1, Ingress, restore sạch và rollback qua Supervisor. [CI HAOS](https://github.com/binhtph/mini-nvr/actions/runs/48550279004/job/149178132762) · [Bản phát hành v3.0.5.2](https://github.com/binhtph/mini-nvr/releases/tag/v3.0.5.2)
+
 # 3.0.5.1
 
 - Chuyển ba nút thêm camera xuống dưới hàng tab Camera. Bên trái hiển thị số camera, số trực tuyến và số đang ghi.
