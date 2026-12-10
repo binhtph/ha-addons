@@ -1,3 +1,11 @@
+# 3.0.4
+
+- Camera & Ghi hình bỏ tab `Chi tiết luồng`; đổi cột `SD / HD` → `Codec`, `Chế độ` → `Ghi hình`, bỏ tiền tố `CH` ở `Kênh`, thêm cột `Sự kiện / Nguồn` và `Thao tác`, bỏ `Xem log` khỏi menu `⋯`. Mỗi camera rẽ nhánh nét đứt xuống các luồng con (`SD`, `HD`) kèm chấm trạng thái xanh/đỏ, thông số luồng và 2 nút icon **Reconnect** + **Nhật ký**.
+- Lưu trữ & Sao lưu → Ổ ghi (`Ước tính thời gian lưu`) bổ sung cột `Tệp`, `Dung lượng`, `File cập nhật` và rẽ nhánh nét đứt xuống từng luồng con của camera.
+- Xem lại (Playback) đổi màu **Sự kiện** sang màu **hồng**, bỏ các nút tải segment bên dưới timeline; bảng **Tệp ghi** thay chữ trạng thái bằng icon (ổ đĩa xanh cục bộ, đồng hồ chờ, Drive/NAS/S3 xanh dương) và thêm cột icon **Tải** trực tiếp từng tệp.
+- Sửa lỗi null-check khi camera chỉ cấu hình 1 luồng SD trong Live Nav / Storage.
+- HAOS AMD64 đã qua nâng cấp, Ingress, backup riêng App, restore sạch và rollback qua Supervisor (`verify-staged-app / supervisor` PASS). Bản phát hành: https://github.com/binhtph/mini-nvr/releases/tag/v3.0.4
+
 # 3.0.3
 
 - Sửa lặp thông báo bản mới và tự dọn cảnh báo lỗi thời sau nâng cấp; rút gọn pill sidebar thành `↑ vX.Y.Z ×` bền vững theo phiên.
