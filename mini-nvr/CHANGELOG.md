@@ -1,3 +1,9 @@
+# 3.0.5.1
+
+- Chuyển ba nút thêm camera xuống dưới hàng tab Camera. Bên trái hiển thị số camera, số trực tuyến và số đang ghi.
+- Viewer thấy và làm mới được trạng thái MQTT Discovery. Cấu hình broker vẫn dùng phiên Admin.
+- HAOS AMD64 đã qua nâng cấp từ 3.0.5, Ingress, backup riêng App, restore sạch và rollback qua Supervisor. [CI HAOS](https://github.com/binhtph/mini-nvr/actions/runs/48524293798/job/149086831526) · [Bản phát hành v3.0.5.1](https://github.com/binhtph/mini-nvr/releases/tag/v3.0.5.1)
+
 # 3.0.5
 
 - **Xem lại:** sửa bố cục danh sách sự kiện, hiển thị thumbnail khi có ảnh và thêm hai nút tải bản ghi gốc hoặc MP4 + AAC.
