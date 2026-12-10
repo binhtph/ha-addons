@@ -1,3 +1,10 @@
+# 3.1.0
+
+- **Sao lưu:** thẻ đích Soft Flat hiển thị tiến trình và quota. **⋯ → Cài đặt** mở hộp thoại giữa màn hình. Lịch sử tác vụ lọc theo đích và có hiển thị thu gọn trên mobile.
+- **Xem lại:** nút Làm mới nằm cạnh nguồn phát lại. Danh sách trống có thông báo. Hai nút Làm mới và Xóa bản ghi của kho ghi nằm trong tab Ổ ghi.
+- **Nguồn sự kiện:** menu thao tác nằm ở từng nguồn. Có thể khôi phục nguồn đã tắt. Software Motion hỗ trợ hai worker đồng thời.
+- HAOS AMD64 đạt nâng cấp từ 3.0.5.2, Ingress, backup riêng App, restore sạch đúng digest, ghi/phát từ Media và rollback qua Supervisor. [Nghiệm thu HAOS](https://github.com/binhtph/mini-nvr/actions/runs/48582296543/job/149301994141) · [Bản phát hành v3.1.0](https://github.com/binhtph/mini-nvr/releases/tag/v3.1.0)
+
 # 3.0.5.2
 
 - **Nguồn sự kiện:** chọn và kiểm tra nguồn ngay trên thanh điều khiển.
