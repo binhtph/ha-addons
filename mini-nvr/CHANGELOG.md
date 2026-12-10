@@ -1,3 +1,11 @@
+# 3.0.3
+
+- Sửa lặp thông báo bản mới và tự dọn cảnh báo lỗi thời sau nâng cấp; rút gọn pill sidebar thành `↑ vX.Y.Z ×` bền vững theo phiên.
+- Sửa ước tính Bitrate / Retention bị kẹt `Đang thu thập` (fallback đa cửa sổ, không để 1 camera offline/rảnh xóa dữ liệu toàn host), đưa cột `File gần nhất` sang bảng **Ước tính thời gian lưu**.
+- Trực tiếp thêm nút **Toàn màn hình** thuần video và xếp 3 nút từng khung thành cột dọc bên phải; Xem lại bỏ tab Thư viện sự kiện, chuyển nút tải màu xuống dưới Timeline, tối ưu bảng Tệp ghi click trực tiếp.
+- Nâng phiên Admin lên **60 phút** + icon mắt; bỏ tab Chế độ ghi & Tự dọn, đưa chỉnh chế độ/mắt xem RTSP/Test SD-HD/Giữ kết nối HD vào **Sửa camera**, chuyển **Chi tiết luồng** sang Camera & Ghi hình; bỏ Thông báo/Lịch sử thông báo ở Tích hợp, đưa `Đã lưu mật khẩu` vào placeholder MQTT và tự đổi cổng `1883 <-> 8883` khi gạt TLS.
+- HAOS AMD64 đã qua nâng cấp từ 3.0.2, Ingress, backup riêng App, restore sạch và rollback qua Supervisor (`verify-staged-app / supervisor` PASS). Bản phát hành: https://github.com/binhtph/mini-nvr/releases/tag/v3.0.3
+
 # 3.0.2
 
 - Hoàn thiện giao diện **Soft Flat khớp 100% bản demo**: gộp nút SD/HD trên Live thành 1 nút nhấn, nút dừng kiêm kết nối lại toàn bộ camera trên view, bỏ chữ thừa dưới footer; gộp thẳng lịch bản ghi vào 1 ô chọn ngày ở Xem lại; bảng Camera thêm cột Chi tiết và menu 3 chấm (`⋯`) có mục Xem log; Chuông thông báo cạnh icon Admin; đồng hồ nhỏ & nút báo bản mới mở GitHub Release ở đáy sidebar.
