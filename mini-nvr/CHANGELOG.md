@@ -1,3 +1,10 @@
+# 3.0.5
+
+- **Xem lại:** sửa bố cục danh sách sự kiện, hiển thị thumbnail khi có ảnh và thêm hai nút tải bản ghi gốc hoặc MP4 + AAC.
+- **Trực tiếp:** lưới 1/4/9/12, nút vuông Dừng và nút tam giác Phát lại. Font và cỡ chữ tùy chỉnh theo nhóm, dùng font offline.
+- **MQTT Discovery:** công tắc và icon làm mới ở tiêu đề. Nút **Lưu cấu hình** nằm cạnh ô mật khẩu khi sửa cấu hình.
+- HAOS AMD64 đạt nâng cấp, Ingress, backup riêng App, restore sạch và rollback qua Supervisor. [CI HAOS](https://github.com/binhtph/mini-nvr/actions/runs/48506811439/job/149027251225) · [Bản phát hành v3.0.5](https://github.com/binhtph/mini-nvr/releases/tag/v3.0.5)
+
 # 3.0.4
 
 - Camera & Ghi hình bỏ tab `Chi tiết luồng`; đổi cột `SD / HD` → `Codec`, `Chế độ` → `Ghi hình`, bỏ tiền tố `CH` ở `Kênh`, thêm cột `Sự kiện / Nguồn` và `Thao tác`, bỏ `Xem log` khỏi menu `⋯`. Mỗi camera rẽ nhánh nét đứt xuống các luồng con (`SD`, `HD`) kèm chấm trạng thái xanh/đỏ, thông số luồng và 2 nút icon **Reconnect** + **Nhật ký**.
