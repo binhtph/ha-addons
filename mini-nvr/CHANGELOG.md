@@ -1,3 +1,11 @@
+# 3.1.1
+
+- **Sao lưu:** cài đặt đích chia thành Kết nối, Camera & loại clip và Chính sách lưu. Thẻ đích ước tính số ngày sao lưu và hiển thị trạng thái tải lên.
+- **Trực tiếp:** bộ lọc thông tin ô camera ghi nhớ theo trình duyệt. Phóng to, Kết nối lại và Nhật ký vẫn dùng được khi tắt thông tin.
+- **Nguồn sự kiện:** trạng thái nằm bên phải. Nhấp vào nguồn đang bật để mở cấu hình.
+- **Hệ thống:** hiển thị phiên bản đang chạy của Mini NVR Backend và MediaMTX.
+- HAOS AMD64 đạt Ingress, nâng cấp, backup riêng App, restore sạch đúng digest, ghi/phát và rollback qua Supervisor. [Nghiệm thu HAOS](https://github.com/binhtph/mini-nvr/actions/runs/48699147778/job/149702737726) · [Bản phát hành v3.1.1](https://github.com/binhtph/mini-nvr/releases/tag/v3.1.1)
+
 # 3.1.0
 
 - **Sao lưu:** thẻ đích Soft Flat hiển thị tiến trình và quota. **⋯ → Cài đặt** mở hộp thoại giữa màn hình. Lịch sử tác vụ lọc theo đích và có hiển thị thu gọn trên mobile.
