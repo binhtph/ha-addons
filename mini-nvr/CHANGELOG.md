@@ -1,3 +1,10 @@
+# 3.1.3
+
+- Trực tiếp nhớ SD/HD. Thanh bên mở hiển thị trạng thái từng dịch vụ và nút đếm ngược làm mới.
+- Thêm tùy chọn thời gian khóa phiên Admin và hoàn thiện một số nhãn tiếng Anh.
+- Kiểm tra Drive trả ngay thành công hoặc thất bại. Lịch sử upload theo vòng đời bản sao, các lỗi còn hiệu lực vẫn tự thử lại.
+- HAOS AMD64 đạt Ingress, nâng cấp, backup riêng App, restore sạch đúng digest, ghi/phát và rollback qua Supervisor. [Nghiệm thu HAOS](https://github.com/binhtph/mini-nvr/actions/runs/48725708436/job/149793121563) · [Bản phát hành v3.1.3](https://github.com/binhtph/mini-nvr/releases/tag/v3.1.3)
+
 # 3.1.2
 
 - **Điều hướng:** từ thanh tài nguyên mở thẳng Camera, Tổng quan hoặc Ổ ghi.
