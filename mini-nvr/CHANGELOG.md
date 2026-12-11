@@ -1,3 +1,11 @@
+# 3.1.2
+
+- **Điều hướng:** từ thanh tài nguyên mở thẳng Camera, Tổng quan hoặc Ổ ghi.
+- **Trực tiếp:** công tắc riêng cho Phóng to, Kết nối lại và Nhật ký.
+- **Mật khẩu:** Admin vẫn phải nhập mật khẩu. Ingress dùng tài khoản HA. Có một ô đổi mật khẩu Viewer khi bật truy cập trực tiếp.
+- **Sao lưu cấu hình:** tùy chọn xuất và nhập bản không mã hóa. Các bản mã hóa cũ vẫn dùng mật khẩu đã đặt.
+- HAOS AMD64 đạt Ingress, nâng cấp, backup riêng App, restore sạch đúng digest, ghi/phát và rollback qua Supervisor. [Nghiệm thu HAOS](https://github.com/binhtph/mini-nvr/actions/runs/48714755438/job/149755420587) · [Bản phát hành v3.1.2](https://github.com/binhtph/mini-nvr/releases/tag/v3.1.2)
+
 # 3.1.1
 
 - **Sao lưu:** cài đặt đích chia thành Kết nối, Camera & loại clip và Chính sách lưu. Thẻ đích ước tính số ngày sao lưu và hiển thị trạng thái tải lên.
