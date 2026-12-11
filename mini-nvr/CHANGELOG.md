@@ -1,3 +1,10 @@
+# 3.1.5
+
+- Tự dọn bản sao kiểm tra lại camera, loại clip, tuổi, quota, chế độ xóa và bảo vệ ở thời điểm thực hiện.
+- Phát hoặc tải clip đã xác minh trong khi cùng đích đang tải lên clip khác. Chỉ khóa clip đang được dọn.
+- Thống nhất màu xanh dương cho tiến độ tải lên và màu đỏ cho lỗi HTTP trong Xem lại.
+- HAOS AMD64 đạt Ingress, nâng cấp, backup riêng App, restore sạch đúng digest, REC SD/EVENT HD và rollback qua Supervisor. [Nghiệm thu HAOS](https://github.com/binhtph/mini-nvr/actions/runs/48792653996/job/150021485545) · [Bản phát hành v3.1.5](https://github.com/binhtph/mini-nvr/releases/tag/v3.1.5)
+
 # 3.1.4
 
 - Gộp trạng thái Mini NVR, MediaMTX và vòng đếm ngược 16 px vào một hàng. Bấm tên dịch vụ để mở khu vực khởi động lại tương ứng.
