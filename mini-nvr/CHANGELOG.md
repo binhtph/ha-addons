@@ -1,3 +1,9 @@
+# 3.2.0
+
+- Nâng MediaMTX lên v1.22.1 trên AMD64 và ARM64.
+- Kiểm tra Live WebRTC/HLS, REC SD/EVENT HD, Playback và Storage Guard trên lab. JPEG ảnh sự kiện từ luồng mô phỏng giải mã được. Camera H8C thật chưa được xác minh trên v3.2.0.
+- HAOS AMD64 đạt Ingress, nâng cấp, backup riêng App, restore sạch đúng digest, REC SD/EVENT HD và rollback qua Supervisor. [Nghiệm thu HAOS](https://github.com/binhtph/mini-nvr/actions/runs/48809628442/job/150082624510) · [Bản phát hành v3.2.0](https://github.com/binhtph/mini-nvr/releases/tag/v3.2.0)
+
 # 3.1.5
 
 - Tự dọn bản sao kiểm tra lại camera, loại clip, tuổi, quota, chế độ xóa và bảo vệ ở thời điểm thực hiện.
