@@ -1,3 +1,10 @@
+# 3.1.4
+
+- Gộp trạng thái Mini NVR, MediaMTX và vòng đếm ngược 16 px vào một hàng. Bấm tên dịch vụ để mở khu vực khởi động lại tương ứng.
+- Thanh tài nguyên trên mobile và khi thu gọn chỉ hiện CPU, RAM, nhiệt độ và lưu trữ.
+- Hoàn thiện các nhãn EN trong bộ lọc Live, Tích hợp, Lưu trữ, Hệ thống và Diagnostics.
+- HAOS AMD64 đạt nâng cấp, Ingress, backup riêng App, restore sạch đúng digest, ghi/phát và rollback qua Supervisor. [Nghiệm thu HAOS](https://github.com/binhtph/mini-nvr/actions/runs/48737741140/job/149832398916) · [Bản phát hành v3.1.4](https://github.com/binhtph/mini-nvr/releases/tag/v3.1.4)
+
 # 3.1.3
 
 - Trực tiếp nhớ SD/HD. Thanh bên mở hiển thị trạng thái từng dịch vụ và nút đếm ngược làm mới.
