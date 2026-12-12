@@ -1,3 +1,9 @@
+# 3.2.1
+
+- Chụp JPEG từ keyframe giải mã được sau khi bỏ qua giây đầu của phiên RTSP. Giữ ảnh hồng ngoại đơn sắc có chi tiết.
+- H8C thật trên HAOS 18.4 đạt ảnh mới MANUAL và Software Motion, Live SD qua HLS và ghi SD trong sự kiện. [Bằng chứng](https://github.com/binhtph/mini-nvr/pull/50)
+- HAOS AMD64 đạt Ingress, nâng cấp từ 3.1.5, backup riêng App, restore sạch và rollback qua Supervisor. [Nghiệm thu HAOS](https://github.com/binhtph/mini-nvr/actions/runs/48828444338/job/150148936484) · [Release v3.2.1](https://github.com/binhtph/mini-nvr/releases/tag/v3.2.1)
+
 # 3.2.0
 
 - Nâng MediaMTX lên v1.22.1 trên AMD64 và ARM64.
