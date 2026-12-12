@@ -1,3 +1,9 @@
+# 3.2.2
+
+- Hệ thống → Tổng quan dịch thông báo thiếu cảm biến nhiệt độ sang tiếng Anh.
+- Sửa lỗi ngắt kết nối khi tải bản sao ngay sau HTTP Range.
+- HAOS AMD64 đạt Ingress, nâng cấp từ 3.1.5, backup riêng App, restore sạch và rollback qua Supervisor. [Nghiệm thu HAOS](https://github.com/binhtph/mini-nvr/actions/runs/48943053464/job/150542427804) · [Release v3.2.2](https://github.com/binhtph/mini-nvr/releases/tag/v3.2.2)
+
 # 3.2.1
 
 - Chụp JPEG từ keyframe giải mã được sau khi bỏ qua giây đầu của phiên RTSP. Giữ ảnh hồng ngoại đơn sắc có chi tiết.
