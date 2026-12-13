@@ -1,3 +1,9 @@
+# 3.2.3
+
+- Lịch sử sao lưu hiển thị tổng theo đích và trạng thái. Mỗi trang tải 50 tác vụ.
+- Bộ lọc Live lưu lựa chọn tự giữ HD theo trình duyệt. HD tiếp tục phát qua hết POST khi đang xem và lượt giữ được nhả khi ẩn tab hoặc dừng Live.
+- HAOS AMD64 đạt Ingress, REC SD/EVENT HD, nâng cấp, backup riêng App, restore sạch và rollback qua Supervisor. [Nghiệm thu HAOS](https://github.com/binhtph/mini-nvr/actions/runs/49125673075/job/151123313484) · [Release v3.2.3](https://github.com/binhtph/mini-nvr/releases/tag/v3.2.3)
+
 # 3.2.2
 
 - Hệ thống → Tổng quan dịch thông báo thiếu cảm biến nhiệt độ sang tiếng Anh.
