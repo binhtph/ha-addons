@@ -1,3 +1,10 @@
+# 3.3.0
+
+- Live SD/HD tiếp tục qua MOT và POST. Đổi bố cục giữ phiên xem của các ô còn trên lưới. MediaMTX nhả nguồn OnDemand sau khi hết người xem và hết nhu cầu ghi.
+- Lịch sử sao lưu loại các dòng kiểm tra đích tự động. Tạm dừng tải lên vẫn giữ cập nhật trạng thái và tự dọn đã cấu hình.
+- Thêm **Chụp sau (giây)** từ 0–120, tính từ lúc sự kiện bắt đầu.
+- HAOS AMD64 đã qua Ingress, nâng cấp, backup riêng App, restore sạch, REC SD/EVENT HD, ổ Media riêng và rollback. [Nghiệm thu HAOS](https://github.com/binhtph/mini-nvr/actions/runs/49211640225/job/151400163656) · [Release v3.3.0](https://github.com/binhtph/mini-nvr/releases/tag/v3.3.0)
+
 # 3.2.3
 
 - Lịch sử sao lưu hiển thị tổng theo đích và trạng thái. Mỗi trang tải 50 tác vụ.
