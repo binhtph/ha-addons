@@ -1,3 +1,8 @@
+# 3.4.0
+
+- Đồng bộ Mini NVR App với v3.4.0, tiếp tục dùng MediaMTX 1.22.1. Các thay đổi cron và nâng image tự động chỉ áp dụng cho Standalone.
+- Cập nhật hướng dẫn cài đặt, nâng cấp, cấu hình và khôi phục. [Kiểm thử HAOS AMD64](https://github.com/binhtph/mini-nvr/actions/runs/50218325583/job/154888190929) · [Phát hành](https://github.com/binhtph/mini-nvr/releases/tag/v3.4.0)
+
 # 3.3.0
 
 - Live SD/HD tiếp tục qua MOT và POST. Đổi bố cục giữ phiên xem của các ô còn trên lưới. MediaMTX nhả nguồn OnDemand sau khi hết người xem và hết nhu cầu ghi.
