@@ -1,3 +1,10 @@
+# 3.4.1
+
+- Phục hồi trạng thái bảo trì cũ sau reboot khi kiểm tra dịch vụ thành công. Kiểm tra để mở khóa trên cả ba nền tảng.
+- Xử lý lỗi đọc JSON trạng thái, tự thử lại và dọn cảnh báo offline khi phục hồi.
+- Thêm Kiểm tra phiên bản mới / Check new version và sửa bản dịch audio.
+- [Kiểm thử HAOS AMD64](https://github.com/binhtph/mini-nvr/actions/runs/50233694272/job/154938379454) · [Phát hành](https://github.com/binhtph/mini-nvr/releases/tag/v3.4.1)
+
 # 3.4.0
 
 - Đồng bộ Mini NVR App với v3.4.0, tiếp tục dùng MediaMTX 1.22.1. Các thay đổi cron và nâng image tự động chỉ áp dụng cho Standalone.
