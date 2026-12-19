@@ -1,3 +1,8 @@
+# 3.4.2
+
+- Dùng MediaMTX v1.22.1-nvr.1 để ổn định timestamp khi ghi H.264/H.265, AAC và G.711.
+- [Kiểm thử HAOS AMD64](https://github.com/binhtph/mini-nvr/actions/runs/50502430686/job/155836872762) · [Phát hành](https://github.com/binhtph/mini-nvr/releases/tag/v3.4.2)
+
 # 3.4.1
 
 - Phục hồi trạng thái bảo trì cũ sau reboot khi kiểm tra dịch vụ thành công. Kiểm tra để mở khóa trên cả ba nền tảng.
